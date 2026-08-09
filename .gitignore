@@ -1,0 +1,24 @@
+# Build output
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets - never commit these
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
